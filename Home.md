@@ -1,2 +1,3 @@
 ## Proyecto I - Dots.
-<a href = ""><img src="https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png" width="200"/>
+<a href = ""><img src="https://github.com/DotsCE1103/Proyecto1_Dots/blob/Turns/src/img/LOGOcolored.png" width="200"/>
+
