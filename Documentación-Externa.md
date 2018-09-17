@@ -45,7 +45,6 @@ Equipo Desarrollador:
 * **Angelo Ortiz** - *Desarrollador* - [angelortizv](https://github.com/angelortizv)
 * **Iván Solís** - *Desarrollador* - [isolis2000](https://github.com/isolis2000)
 * **Jonathan Esquivel** - *Desarrollador* - [jesquivel48](https://github.com/jesquivel48)
-* **Omar Hidalgo** - *Desarrollador* - [Omar1605](https://github.com/Omar1605)
 
 <a href = ""><img src="https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png" width="200"/>
 
