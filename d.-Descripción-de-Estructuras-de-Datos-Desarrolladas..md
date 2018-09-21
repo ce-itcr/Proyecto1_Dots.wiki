@@ -3,9 +3,10 @@
 Para el presente proyecto, se requería utilizar Estructuras de Datos Lineales. En nuestro caso particular utilizamos las siguientes:
 
 
-1. 
-2. 
-3. 
+1. Listas Enlazadas
+2. Cola de Jugadores (Queue)
+3. Diccionario (HashMap)
+4. More
 
 ## 1. 
 Descripción: 
