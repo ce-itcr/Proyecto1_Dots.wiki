@@ -8,7 +8,7 @@ Para el presente proyecto, se utilizaron los siguientes algoritmos:
 3. Creación de Listas Enlazadas
 
 
-## 1. 
+## 1. Comunicación Cliente-Servidor.
 **Descripción:** 
 Algoritmo diseñado para manejar la comunicación entre el los clientes y el servidor; desde el manejo de turnos y puntaje hasta la sincronización de la pantalla de los jugadores para que se esté jugando al mismo tiempo.
 
@@ -18,7 +18,7 @@ Se implementa utilizando Sockets TCP, los cuales se abren y se cierran dependien
 
 ``
 
-## 2. 
+## 2. Reconocimiento de Figuras.
 **Descripción:**
 Algoritmo diseñado para reconocer diversas figuras creadas a través de cuadrados y triángulos en la malla de juego para así sumar puntos al jugador que las consiga crear.
 
@@ -28,7 +28,7 @@ Al crearse la malla del juego (matriz), se crea simultaneamente una lista vacía
 
 ``
 
-## 3. 
+## 3. Creación de Listas Enlazadas.
 **Descripción:** 
 Algoritmo diseñado para crear listas enlazadas de nodos para ser enviadas al servidor y a los clientes durante el transcurso del juego.
 
