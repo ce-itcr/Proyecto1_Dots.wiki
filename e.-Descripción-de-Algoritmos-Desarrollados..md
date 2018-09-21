@@ -21,7 +21,7 @@ Se implementa utilizando Sockets TCP, los cuales se abren y se cierran dependien
 
 
 ```java
-	public void run() {
+public void run() {
 		try {
 		serverSocket = new ServerSocket(port1);
 		clientSocket = serverSocket.accept();
