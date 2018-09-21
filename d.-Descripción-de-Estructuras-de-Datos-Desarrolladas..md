@@ -10,7 +10,7 @@ Para el presente proyecto, se requería utilizar Estructuras de Datos Lineales. 
 ## 1. 
 Descripción: Las listas enlazadas son listas que están compuestas por nodos, estos nodos tienen el dato deseado y la dirección del nodo anterior a el, en el caso del último nodo el siguiente tiene un valor de "null". Para acceder a la lista se tiene que tener la dirección del último nodo que se agrego y se va ir recorriendo la lista llamando al siguiente nodo encontrar el dato deseado o hasta llegar al final de la lista.
 
-Implementación: Para implementar la las listas enlazadas se creo una clase "NodeList" que tenga el valor del siguiente nodo, el nombre del punto y un valor para otra lista. Esta clase contiene dos constructor, setters y getters y por ultimo un "display" de los datos. Después de esto se va crear otra clase llamada "List" que va tener el valor del último nodo que se agregó, también va tener dos constructores, uno que cree un nodo con el valor de List y otro que cree un nodo con el valor del nombre del botón y por último va tener una función que llame a la función "display". 
+Implementación: Para implementar la las listas enlazadas se creo una clase "NodeList" que tenga el valor del siguiente nodo, el nombre del punto y un valor para otra lista. Esta clase contiene dos constructor, setters y getters y por ultimo un "display" de los datos. Después de esto se crea otra clase llamada "List" que va tener el valor del último nodo que se agregó, también va tener dos constructores, uno que cree un nodo con el valor de List y otro que cree un nodo con el valor del nombre del circulo y por último va tener una función que llame a la función "display". 
 
 
 ``
