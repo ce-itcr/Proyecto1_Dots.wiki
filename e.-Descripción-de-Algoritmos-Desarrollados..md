@@ -33,7 +33,7 @@ Al crearse la malla del juego (matriz), se crea simultaneamente una lista vacía
 Algoritmo diseñado para crear listas enlazadas de nodos para ser enviadas al servidor y a los clientes durante el transcurso del juego.
 
 **Implementación:**
-
+Para implementar la las listas enlazadas se creo una clase "NodeList" que tenga el valor del siguiente nodo, el nombre del punto y un valor para otra lista. Esta clase contiene dos constructor, setters y getters y por ultimo un "display" de los datos. Después de esto se crea otra clase llamada "List" que va tener el valor del último nodo que se agregó, también va tener dos constructores, uno que cree un nodo con el valor de List y otro que cree un nodo con el valor del nombre del circulo y por último va tener una función que llame a la función "display". Se utiliza en la creación del diccionario y en el nombramiento de los botones.
 
 
 ``
