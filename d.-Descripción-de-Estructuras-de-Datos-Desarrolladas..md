@@ -18,7 +18,7 @@ Implementación: Para implementar la las listas enlazadas se creo una clase "Nod
 ## 2. 
 Descripción: La cola de jugadores o Queue, estas listas tienen comportamiento FIFO (First in First Out).
 
-Implementación: Para implementar la cola se va crear las dos operaciones necesarias de las listas de cola enqueue y dequeue estas van a servir para hacer que los clientes entren en cola hasta que termine el juego que esta en proceso o hasta que entre un segundo jugador. 
+Implementación: Para implementar la cola se va crear las dos operaciones necesarias de las listas de cola enqueue y dequeue estas van a servir para hacer que los clientes entren en cola hasta que termine el juego que esta en proceso o hasta que entre un segundo jugador, cuando se cumplen los dos casos se van a remover de la lista los primeros usuarios en entrar y se van a ingresar al juego. 
 
 
 ``
