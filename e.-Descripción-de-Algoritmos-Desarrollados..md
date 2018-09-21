@@ -21,7 +21,22 @@ Se implementa utilizando Sockets TCP, los cuales se abren y se cierran dependien
 
 
 ```java
-
+	public void run() {
+		try {
+		serverSocket = new ServerSocket(port1);
+		clientSocket = serverSocket.accept();
+		out = new PrintWriter(clientSocket.getOutputStream());
+		in = new BufferedReader(new InputStreamReader(clientSocket.getInputStream()));
+		String inputLine;
+		while (true) {
+			inputLine = in.readLine();
+			System.out.println(inputLine);
+		        out.println(Server_com.sendToClient());
+			
+		}
+		}catch (Exception e) {
+			System.out.println(e);
+		}
 ```
 
 ## 2. Reconocimiento de Figuras.
