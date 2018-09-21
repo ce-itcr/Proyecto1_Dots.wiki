@@ -114,7 +114,52 @@ public class List {
 
 
 ```java
+class QueueNode 
+{ 
+	int port; 
+	QueueNode next; 
+	
+	public QueueNode(int port) { 
+		this.port = port; 
+		this.next = null; 
+	} 
+} 
 
+class Queue 
+{ 
+	QueueNode front;
+	QueueNode rear; 
+	
+	public Queue() { 
+		this.front = null;
+		this.rear = null; 
+	} 
+	
+	public void enqueue(int port) { 
+		QueueNode queue = new QueueNode(port); 
+	 
+		if (this.rear == null) { 
+		this.front = queue;
+		this.rear = queue;
+		} 
+
+		this.rear.next = queue; 
+		this.rear = queue; 
+	} 
+	
+	public QueueNode dequeue() { 
+		if (this.front == null) 
+		return null; 
+	
+		QueueNode queue = this.front; 
+		this.front = this.front.next; 
+	
+		if (this.front == null) 
+		this.rear = null; 
+		return queue; 
+		
+	} 
+} 
 ```
 
 
