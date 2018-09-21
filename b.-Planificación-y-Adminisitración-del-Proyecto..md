@@ -69,23 +69,26 @@
 ```
 2.5.1 Funcionalidad del juego
 
- 2.5.1.1 Creación de botones (puntos a unir)
-   Línea de unión
-   Unir solo puntos adyacentes
+ 2.5.1.1 Creación de puntos
+   Creación de líneas de unión
+   
 
  2.5.1.2 Manejo de turnos (diferenciar con diferentes colores)
+    Cambio de turno entre ambos jugadores
 
  2.5.1.3 Cambio de color 
-   Líneas
-   Puntos
-   Figuras
+    Líneas
+    Puntos
+    Figuras
 
  2.5.1.4 Reconocimiento de figuras
-   Cuadrados
-   Triángulos
-   Combinaciones
+    Cuadrados
+    Triángulos
+    Combinaciones
 
- 2.5.1.5 Puntaje
+ 2.5.1.5 Manejo de Puntaje
+    Calculo de puntaje.
+    Envío de puntaje a los dos clientes.
 
  2.5.1.6 Deshabilitar área de figuras creadas
 
@@ -106,11 +109,15 @@
     Entender cuándo se está en la cola de espera y desplegar en interfaz.
     Reconocimiento de turno.
     Reconocimiento de movimientos de ambos jugadores (diferentes colores).
+
   2.5.2.3 Configuración de Socket
 
   2.5.2.4 Datos JSON
-    A definir
-
+    Creación de listas enlazadas de nodos.
+    Conversión de nodos a arrays.
+    Conversión de matriz a listas separadas.
+    Conversión de listas separadas a json.
+    
 2.5.3 Comprensión de Listas
   2.5.3.1 Cliente
     Comprender “planos” de la interfaz a desplegar.
