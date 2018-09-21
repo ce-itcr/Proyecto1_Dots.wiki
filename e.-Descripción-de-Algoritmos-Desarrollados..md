@@ -52,10 +52,6 @@ Algoritmo diseñado para reconocer diversas figuras creadas a través de cuadrad
 Al crearse la malla del juego (matriz), se crea simultaneamente una lista vacía, en la cual se van introduciendo las líneas creadas uniendo los puntos. Luego de esto, al enviar la línea y malla al servidor, este las analiza y crea un diccionario (HashMap) para guardar los dos puntos que se unieron a partir de las líneas. El servidor luego procede a analizar la lista de líneas, leyendo el recorrido desde la última línea creada a todo lo que se conecte con esta, si se logra llegar al mismo punto de origen desde otro punto, entonces esto significará que se cerró la figura que se estaba creando. Luego de esto, lo único que sigue es agregar los puntos al jugador al cual le pertenece el punto en el cual se completó la figura, cambiar el turno e imprimir la pantalla en la interfaz gráfica de ambos clientes simultaneamente.
 
 
-```java
-```
-
-
 ## 3. Creación de Listas Enlazadas.
 **Descripción:** 
 Algoritmo diseñado para crear listas enlazadas de nodos para ser enviadas al servidor y a los clientes durante el transcurso del juego.
