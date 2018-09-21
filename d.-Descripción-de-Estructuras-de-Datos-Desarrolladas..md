@@ -6,7 +6,6 @@ Para el presente proyecto, se requería utilizar Estructuras de Datos Lineales. 
 1. Listas Enlazadas
 2. Cola de Jugadores (Queue)
 3. Diccionario (HashMap)
-4. More
 
 ## 1. 
 Descripción: 
