@@ -28,6 +28,8 @@ Se implementa utilizando Sockets TCP, los cuales se abren y se cierran dependien
 <p align="center">
 <a href = ""><img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1537557352/422070076ddb3b0733e097ac7c80b45f.jpg" width="400"/>
 </p>
+
+
 **Descripción:**
 Algoritmo diseñado para reconocer diversas figuras creadas a través de cuadrados y triángulos en la malla de juego para así sumar puntos al jugador que las consiga crear.
 
