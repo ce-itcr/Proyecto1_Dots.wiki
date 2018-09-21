@@ -5,7 +5,7 @@ Para el presente proyecto, se utilizaron los siguientes algoritmos:
 
 1. Comunicación Cliente-Servidor
 2. Reconocimiento de Figuras
-3. Listas Enlazadas
+3. Creación de Listas Enlazadas
 
 
 ## 1. 
