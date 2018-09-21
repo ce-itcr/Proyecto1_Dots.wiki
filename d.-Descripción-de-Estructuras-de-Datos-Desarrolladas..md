@@ -170,14 +170,6 @@ class Queue
 
 **Descripción:** El HashMap es uno de los objetos mas utilizados en java, implementa la interficie Map y no es mas que un conjunto de key-value. En esto objeto puedes guardar cualquier tipo de objeto, asignándole una key, para, mas tarde, poder recuperar ese objeto mediante la key. EL HashMap tiene un constructor sin parámetros new HashMap() y otros constructores con parámetro que, para un uso "normal", no los necesitas. Tiene infinidad de usos, pero suele utilizarse para "agrupar" diferente información en un único objeto
 
-**Implementación:**
-
-
-```java
-
-```
-
-
 
 <p align="center">
 <a href = ""><img src="https://github.com/DotsCE1103/Proyecto1_Dots/blob/master/src/img/LOGOcolored.png" width="200"/>
