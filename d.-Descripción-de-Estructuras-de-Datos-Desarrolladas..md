@@ -114,10 +114,10 @@ public class List {
 
 
 ```java
-class QueueNode 
+public class QueueNode 
 { 
-	int port; 
-	QueueNode next; 
+	public int port; 
+	public QueueNode next; 
 	
 	public QueueNode(int port) { 
 		this.port = port; 
@@ -125,10 +125,10 @@ class QueueNode
 	} 
 } 
 
-class Queue 
+public class Queue 
 { 
-	QueueNode front;
-	QueueNode rear; 
+	public QueueNode front;
+	public QueueNode rear; 
 	
 	public Queue() { 
 		this.front = null;
