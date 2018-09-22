@@ -2,9 +2,7 @@
 ### 2.1 Historias de Usuario.
 ```
 2.1.1 Como usuario, deseo tener un juego que posea lógica en un servidor.
-  Como usuario, deseo poder elegir la cantidad de columnas y filas que tenga mi malla por partida. 
   Como usuario, deseo obtener puntaje dependiendo de área cubierta al cerrar segmentos.
-  Como usuario, deseo obtener puntaje dependiendo de la figura formada.
   Como usuario, deseo que se muestren las reglas del juego en una pantalla aparte.
   Como usuario, deseo que cada jugador tenga un turno para hacer su jugada
   Como usuario, deseo que solo interactúen dos jugadores por partida.
@@ -24,7 +22,6 @@
 2.2.1 Alta.
   Como usuario, deseo obtener puntaje dependiendo de la figura formada.
   Como usuario, deseo obtener puntaje dependiendo de área cubierta al cerrar segmentos.
-  Como usuario, deseo que cada jugador tenga un turno para hacer su jugada
   Como usuario, deseo que solo interactúen dos jugadores por partida.
   Como usuario, deseo que en mi aplicación se muestre la malla de puntos.
 
@@ -35,7 +32,6 @@
   Como usuario, deseo que la aplicación muestre el puntaje y los turnos de cada jugador.
     
 2.2.3 Baja.
-  Como usuario, deseo poder elegir la cantidad de columnas y filas que tenga mi malla por partida. 
   Como usuario, deseo que se muestren las reglas del juego en una pantalla aparte.
 
 
@@ -45,13 +41,11 @@
 ```
 2.3.1 Muy a Menudo.
   Como usuario, deseo obtener puntaje dependiendo de área cubierta al cerrar segmentos.
-  Como usuario, deseo obtener puntaje dependiendo de la figura formada.
   Como usuario, deseo que cada jugador tenga un turno para hacer su jugada
   Como usuario, deseo que solo interactúen dos jugadores por partida.
   Como usuario, deseo que en mi aplicación se muestre la malla de puntos.
 
 2.3.2 A menudo.
-  Como usuario, deseo poder elegir la cantidad de columnas y filas que tenga mi malla por partida.
   Como usuario, deseo que no se puedan unir puntos dentro del área de las figuras que ya están formadas.
   Como usuario, deseo que en mi aplicación se muestren los segmentos que van uniendo ambos jugadores.
   Como usuario, deseo que la aplicación muestre el puntaje y los turnos de cada jugador.
@@ -63,6 +57,11 @@
 ```
 
 ### 2.4 Plan de Iteración para un Desarrollo Incremental.
+
+<p align="center">
+<a href = ""><img src="" width="200"/>
+</p>
+
 
 ### 2.5 Descomposición de cada historia de Usuario en Tareas.
 
