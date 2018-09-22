@@ -58,9 +58,8 @@
 
 ### 2.4 Plan de Iteración para un Desarrollo Incremental.
 
-<p align="center">
-<a href = ""><img src="" width="200"/>
-</p>
+<a href = ""><img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1537576153/Dots/Plan_de_iteraciones.png" />
+
 
 
 ### 2.5 Descomposición de cada historia de Usuario en Tareas.
