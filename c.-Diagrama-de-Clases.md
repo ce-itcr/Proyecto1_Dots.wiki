@@ -1,5 +1,11 @@
 # Diagrama de Clases | DOTS.
 
 <p align="center">
-<img src="https://res.cloudinary.com/dltlu1jod/image/upload/v1537583142/Dots/Diagrama_de_Clases_Dots_CE_1103.png" width="1000"/>
+<img src="https://res.cloudinary.com/dltlu1jod/image/upload/v1539402773/Diagrama_de_Clases_Dots_CE_1103-Servidor.png" 
+width="1000"/>
+</p>
+
+<p align="center">
+<img src="https://res.cloudinary.com/dltlu1jod/image/upload/v1539402770/Diagrama_de_Clases_Dots_CE_1103-Cliente.png" 
+width="1000"/>
 </p>
