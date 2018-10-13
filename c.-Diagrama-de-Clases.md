@@ -7,7 +7,7 @@
 width="1000"/>
 </p>
 
-## 1. Cliente.
+## 2. Cliente.
 
 <p align="center">
 <img src="https://res.cloudinary.com/dltlu1jod/image/upload/v1539402770/Diagrama_de_Clases_Dots_CE_1103-Cliente.png" 
