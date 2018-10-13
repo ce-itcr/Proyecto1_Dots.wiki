@@ -1,4 +1,4 @@
-# Diagrama de Clases | DOTS.
+# Diagramas de Clases | DOTS.
 
 ## 1. Servidor
 
